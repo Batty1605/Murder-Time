@@ -1,9 +1,7 @@
 [
-  {
   "host": "gateway.lavahost.net",
   "port": 443,
   "password": "lh_fb50e563",
   "secure": true,
   "name": "MurderTime"
-  }
 ]
